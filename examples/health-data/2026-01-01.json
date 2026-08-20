@@ -1,0 +1,23 @@
+{
+  "schema_version": "1",
+  "date": "2026-01-01",
+  "exercise_time": [],
+  "steps": [{ "value": "1250", "timestamp": "1 ene 2026, 10:00", "source": "Ejemplo", "unit": "steps" }],
+  "respiratory_rate": [],
+  "blood_oxygen": [],
+  "active_energy": [],
+  "heart_rate": [
+    { "value": 64, "timestamp": "1 ene 2026, 08:02", "source": "Ejemplo", "unit": "bpm" },
+    { "value": 68, "timestamp": "1 ene 2026, 08:08", "source": "Ejemplo", "unit": "bpm" }
+  ],
+  "resting_heart_rate": [],
+  "walking_heart_rate_average": [],
+  "hrv": [],
+  "sleep": [
+    { "start": "31 dic 2025, 23:40", "end": "1 ene 2026, 03:10", "source": "Ejemplo", "stage": "Core" },
+    { "start": "1 ene 2026, 03:10", "end": "1 ene 2026, 04:00", "source": "Ejemplo", "stage": "Deep" },
+    { "start": "1 ene 2026, 04:00", "end": "1 ene 2026, 05:25", "source": "Ejemplo", "stage": "REM" },
+    { "start": "1 ene 2026, 05:25", "end": "1 ene 2026, 07:40", "source": "Ejemplo", "stage": "Core" }
+  ],
+  "wrist_temperature": []
+}
